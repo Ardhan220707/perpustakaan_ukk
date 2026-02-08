@@ -1,0 +1,18 @@
+# System Files
+.DS_Store
+Thumbs.db
+
+# XAMPP / Local Config
+/config/database.php.local
+/config/koneksi.php.local
+
+# Uploads (optional: ignore actual images but keep folder)
+/uploads/*
+!/uploads/.gitkeep
+
+# Temp / Vendor
+/vendor/
+node_modules/
+.vscode/
+.idea/
+*.log

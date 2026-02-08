@@ -1,0 +1,139 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary-color: #2c7be5;
+    --primary-hover: #1a68d1;
+    --secondary-color: #6e84a3;
+    --dark-color: #12263f;
+    --body-bg: #f2f5f7;
+    --card-bg: #ffffff;
+
+    --success-color: #00d97e;
+    --warning-color: #f6c343;
+    --danger-color: #e63757;
+
+    --border-radius-lg: 16px;
+    --border-radius-md: 12px;
+    --box-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+    --box-shadow-md: 0 5px 15px rgba(0, 0, 0, 0.05);
+    --box-shadow-lg: 0 10px 30px rgba(0, 0, 0, 0.1);
+    --transition: all 0.3s ease;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--body-bg);
+    color: var(--dark-color);
+}
+
+/* --- Shared Components --- */
+.card {
+    border: none;
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--box-shadow-md);
+    transition: var(--transition);
+    overflow: hidden;
+}
+
+.main-card {
+    background: var(--card-bg);
+    border-radius: var(--border-radius-lg);
+    padding: 30px;
+    box-shadow: var(--box-shadow-md);
+    border: 1px solid rgba(241, 245, 249, 0.8);
+    margin-bottom: 30px;
+}
+
+.btn {
+    border-radius: 8px;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    transition: var(--transition);
+}
+
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+}
+
+.badge {
+    padding: 0.5em 0.8em;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+.form-control,
+.form-select {
+    border-radius: 10px;
+    padding: 10px 15px;
+    border: 1px solid #e2e8f0;
+    font-size: 0.95rem;
+    background-color: #fff;
+    transition: var(--transition);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 3px rgba(44, 123, 229, 0.1);
+}
+
+/* --- Soft Badges --- */
+.bg-soft-primary {
+    background-color: rgba(44, 123, 229, 0.1);
+    color: var(--primary-color);
+}
+
+.bg-soft-success {
+    background-color: rgba(0, 217, 126, 0.1);
+    color: #00d97e;
+}
+
+.bg-soft-warning {
+    background-color: rgba(246, 195, 67, 0.1);
+    color: #f6c343;
+}
+
+.bg-soft-danger {
+    background-color: rgba(230, 55, 87, 0.1);
+    color: #e63757;
+}
+
+/* --- Specific Utilities --- */
+.rounded-pill {
+    border-radius: 50rem !important;
+}
+
+.shadow-soft {
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.05), 0 8px 10px -6px rgba(0, 0, 0, 0.01);
+}
+
+/* --- Utilities --- */
+.no-scrollbar::-webkit-scrollbar {
+    display: none;
+}
+
+.no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+
+/* Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
